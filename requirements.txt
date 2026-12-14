@@ -1,6 +1,7 @@
-streamlit
+streamlit>=1.18
 yfinance
 pandas
 numpy
 scipy
 arch
+pytest
